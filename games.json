@@ -2,7 +2,7 @@
   {
     "datetime": "Fri, 12/4, 5:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -13, O/U 51.5",
+    "odds": "LIB -13.5, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "Jacksonville St.",
@@ -51,7 +51,7 @@
     "awayTeam": {
       "name": "Texas Tech",
       "mascot": "TTU",
-      "rank": "11",
+      "rank": "9",
       "record": "11-1",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/J35zOhgqgEbgsQ.R8k3Hiw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260721/500px/texastech_dbg.png.cf.webp"
@@ -68,7 +68,7 @@
   {
     "datetime": "Fri, 12/4, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BSU -16.5, O/U 57.5",
+    "odds": "BSU -17, O/U 57.5",
     "tv": "",
     "awayTeam": {
       "name": "SDSU",
@@ -112,12 +112,12 @@
   {
     "datetime": "Sat, 12/5, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -3.5, O/U 58.5",
+    "odds": "MIA -3.5, O/U 57.5",
     "tv": "",
     "awayTeam": {
       "name": "Wake Forest",
       "mascot": "WAKE",
-      "rank": "8",
+      "rank": "7",
       "record": "11-1",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/czh44PRv7cssqrQm4aasHQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/wake_forest.png.cf.webp"
@@ -125,7 +125,7 @@
     "homeTeam": {
       "name": "Miami (FL)",
       "mascot": "MIA",
-      "rank": "7",
+      "rank": "6",
       "record": "11-1",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/DRdOTbhUxL8J95PvPxS6HQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/miami_fl.png.cf.webp"
@@ -183,7 +183,7 @@
     "awayTeam": {
       "name": "Indiana",
       "mascot": "IND",
-      "rank": "14",
+      "rank": "11",
       "record": "10-2",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/tV0FJqQnCIXCRYT.p35k9A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20190606/500x500/indiana_s.png.cf.webp"
@@ -191,7 +191,7 @@
     "homeTeam": {
       "name": "UCLA",
       "mascot": "",
-      "rank": "9",
+      "rank": "14",
       "record": "10-2",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/2jhGlSecRBIz63RSnP7ewQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181206/500x500/ucla.png.cf.webp"
@@ -200,7 +200,7 @@
   {
     "datetime": "Sat, 12/5, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "",
+    "odds": "UTSA -7, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "North Texas",
