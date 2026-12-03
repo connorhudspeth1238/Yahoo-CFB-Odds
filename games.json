@@ -24,7 +24,7 @@
   {
     "datetime": "Fri, 12/4, 6:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "GASO -2.5, O/U 52.5",
+    "odds": "GASO -3, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisiana Tech",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sat, 12/5, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -3.5, O/U 57.5",
+    "odds": "MIA -3, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "Wake Forest",
@@ -156,7 +156,7 @@
   {
     "datetime": "Sat, 12/5, 3:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UGA -9.5, O/U 44.5",
+    "odds": "UGA -8.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Texas",
@@ -178,29 +178,29 @@
   {
     "datetime": "Sat, 12/5, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "IND -14, O/U 38.5",
+    "odds": "",
     "tv": "",
     "awayTeam": {
-      "name": "Indiana",
-      "mascot": "IND",
-      "rank": "11",
-      "record": "10-2",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/tV0FJqQnCIXCRYT.p35k9A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20190606/500x500/indiana_s.png.cf.webp"
-    },
-    "homeTeam": {
       "name": "UCLA",
       "mascot": "",
       "rank": "14",
       "record": "10-2",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/2jhGlSecRBIz63RSnP7ewQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181206/500x500/ucla.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Indiana",
+      "mascot": "IND",
+      "rank": "11",
+      "record": "10-2",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/tV0FJqQnCIXCRYT.p35k9A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20190606/500x500/indiana_s.png.cf.webp"
     }
   },
   {
     "datetime": "Sat, 12/5, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UTSA -7, O/U 54.5",
+    "odds": "UTSA -6.5, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "North Texas",
