@@ -2,7 +2,7 @@
   {
     "datetime": "Fri, 12/4, 5:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -13.5, O/U 50.5",
+    "odds": "LIB -12.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Jacksonville St.",
@@ -68,7 +68,7 @@
   {
     "datetime": "Fri, 12/4, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BSU -17, O/U 57.5",
+    "odds": "BSU -17.5, O/U 57.5",
     "tv": "",
     "awayTeam": {
       "name": "SDSU",
@@ -90,7 +90,7 @@
   {
     "datetime": "Fri, 12/4, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UNM -7, O/U 39.5",
+    "odds": "UNM -9.5, O/U 39.5",
     "tv": "",
     "awayTeam": {
       "name": "N. Dak. St.",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sat, 12/5, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -3, O/U 56.5",
+    "odds": "MIA -3, O/U 57.5",
     "tv": "",
     "awayTeam": {
       "name": "Wake Forest",
@@ -156,7 +156,7 @@
   {
     "datetime": "Sat, 12/5, 3:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UGA -8.5, O/U 43.5",
+    "odds": "UGA -8, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Texas",
@@ -200,7 +200,7 @@
   {
     "datetime": "Sat, 12/5, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UTSA -6.5, O/U 54.5",
+    "odds": "UTSA -5, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "North Texas",
