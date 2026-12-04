@@ -2,7 +2,7 @@
   {
     "datetime": "Fri, 12/4, 5:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -12.5, O/U 51.5",
+    "odds": "LIB -11.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Jacksonville St.",
@@ -24,7 +24,7 @@
   {
     "datetime": "Fri, 12/4, 6:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "GASO -3, O/U 51.5",
+    "odds": "GASO -3, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisiana Tech",
@@ -156,7 +156,7 @@
   {
     "datetime": "Sat, 12/5, 3:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UGA -8, O/U 43.5",
+    "odds": "UGA -7.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Texas",
@@ -200,7 +200,7 @@
   {
     "datetime": "Sat, 12/5, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UTSA -5, O/U 56.5",
+    "odds": "UTSA -4.5, O/U 57.5",
     "tv": "",
     "awayTeam": {
       "name": "North Texas",
