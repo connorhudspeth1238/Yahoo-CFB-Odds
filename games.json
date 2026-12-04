@@ -2,7 +2,7 @@
   {
     "datetime": "Fri, 12/4, 5:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -11.5, O/U 51.5",
+    "odds": "LIB -11.5, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "Jacksonville St.",
@@ -24,7 +24,7 @@
   {
     "datetime": "Fri, 12/4, 6:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "GASO -3, O/U 50.5",
+    "odds": "GASO -3.5, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisiana Tech",
@@ -46,7 +46,7 @@
   {
     "datetime": "Fri, 12/4, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UTAH -2.5, O/U 61.5",
+    "odds": "UTAH -1.5, O/U 62.5",
     "tv": "",
     "awayTeam": {
       "name": "Texas Tech",
@@ -68,7 +68,7 @@
   {
     "datetime": "Fri, 12/4, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BSU -17.5, O/U 57.5",
+    "odds": "BSU -17.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "SDSU",
@@ -90,7 +90,7 @@
   {
     "datetime": "Fri, 12/4, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UNM -9.5, O/U 39.5",
+    "odds": "UNM -9.5, O/U 37.5",
     "tv": "",
     "awayTeam": {
       "name": "N. Dak. St.",
