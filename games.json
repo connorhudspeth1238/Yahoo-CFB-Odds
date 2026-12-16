@@ -1,52 +1,8 @@
 [
   {
-    "datetime": "Tue, 12/15, 4:30 PM CDT",
-    "status": "UPCOMING",
-    "odds": "TLSA -4, O/U 53.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Kennesaw St.",
-      "mascot": "KENN",
-      "rank": "",
-      "record": "6-6",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/FXEgUhX__l6Zk9xjWBJ2kw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaab/20230224/500x500/kennesaw-state-owls.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Tulsa",
-      "mascot": "TLSA",
-      "rank": "",
-      "record": "7-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/AImL3Jv9p7xVHWuUuDTkQg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181212/500x500/tulsa_s.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Tue, 12/15, 8:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "UNT -12.5, O/U 57.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Buffalo",
-      "mascot": "BUFF",
-      "rank": "",
-      "record": "9-4",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/tQWL4VRZdNF6dKNLqrrjmA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20191210/500x500/buffalo.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "North Texas",
-      "mascot": "UNT",
-      "rank": "",
-      "record": "8-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/YBstmcZrKolhTK2e9abgQA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181211/500x500/north_texas.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Wed, 12/16, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "FRES -4.5, O/U 55.5",
+    "odds": "FRES -4, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "South Alabama",
@@ -68,7 +24,7 @@
   {
     "datetime": "Fri, 12/18, 10:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "CONN -2.5, O/U 65.5",
+    "odds": "CONN -2.5, O/U 67.5",
     "tv": "",
     "awayTeam": {
       "name": "Connecticut",
@@ -112,7 +68,7 @@
   {
     "datetime": "Fri, 12/18, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "BYU -1, O/U 44.5",
+    "odds": "IND -1.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Indiana",
@@ -178,7 +134,7 @@
   {
     "datetime": "Sat, 12/19, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -7, O/U 64.5",
+    "odds": "MIA -7.5, O/U 62.5",
     "tv": "",
     "awayTeam": {
       "name": "Texas Tech",
@@ -266,7 +222,7 @@
   {
     "datetime": "Tue, 12/22, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "GASO -7.5, O/U 53.5",
+    "odds": "GASO -7.5, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "Toledo",
@@ -332,7 +288,7 @@
   {
     "datetime": "Wed, 12/23, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "AFA -8, O/U 53.5",
+    "odds": "AFA -8.5, O/U 53.5",
     "tv": "",
     "awayTeam": {
       "name": "UTSA",
@@ -376,7 +332,7 @@
   {
     "datetime": "Wed, 12/23, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -3, O/U 41.5",
+    "odds": "LIB -3, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Liberty",
@@ -965,6 +921,50 @@
       "record": "7-5",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/BpjUNdnm2Xcx3peveL3ECQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/LSU_Tigers_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Tue, 12/15 CDT",
+    "status": "FINAL",
+    "odds": "TLSA -3.5, U 56.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Kennesaw St.",
+      "mascot": "KENN",
+      "rank": "",
+      "record": "6-7",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/FXEgUhX__l6Zk9xjWBJ2kw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaab/20230224/500x500/kennesaw-state-owls.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Tulsa",
+      "mascot": "TLSA",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/AImL3Jv9p7xVHWuUuDTkQg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181212/500x500/tulsa_s.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Tue, 12/15 CDT",
+    "status": "FINAL",
+    "odds": "BUFF +13.5, O 56.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Buffalo",
+      "mascot": "BUFF",
+      "rank": "",
+      "record": "9-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/tQWL4VRZdNF6dKNLqrrjmA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20191210/500x500/buffalo.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "North Texas",
+      "mascot": "UNT",
+      "rank": "",
+      "record": "9-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/YBstmcZrKolhTK2e9abgQA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181211/500x500/north_texas.png.cf.webp"
     }
   }
 ]
