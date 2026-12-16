@@ -2,7 +2,7 @@
   {
     "datetime": "Wed, 12/16, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "FRES -3.5, O/U 55.5",
+    "odds": "FRES -3, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "South Alabama",
@@ -46,7 +46,7 @@
   {
     "datetime": "Fri, 12/18, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "ALA -14.5, O/U 54.5",
+    "odds": "ALA -15.5, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "Cincinnati",
@@ -68,7 +68,7 @@
   {
     "datetime": "Fri, 12/18, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "IND -1.5, O/U 44.5",
+    "odds": "IND -1.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Indiana",
@@ -134,7 +134,7 @@
   {
     "datetime": "Sat, 12/19, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -7.5, O/U 62.5",
+    "odds": "MIA -8.5, O/U 62.5",
     "tv": "",
     "awayTeam": {
       "name": "Texas Tech",
