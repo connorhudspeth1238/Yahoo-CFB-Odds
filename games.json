@@ -2,7 +2,7 @@
   {
     "datetime": "Wed, 12/16, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "FRES -4, O/U 55.5",
+    "odds": "FRES -3.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "South Alabama",
@@ -46,7 +46,7 @@
   {
     "datetime": "Fri, 12/18, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "ALA -14, O/U 54.5",
+    "odds": "ALA -14.5, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "Cincinnati",
@@ -222,7 +222,7 @@
   {
     "datetime": "Tue, 12/22, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "GASO -7.5, O/U 54.5",
+    "odds": "GASO -10.5, O/U 52.5",
     "tv": "",
     "awayTeam": {
       "name": "Toledo",
@@ -464,7 +464,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -3, O/U 48.5",
+    "odds": "MRSH -3.5, O/U 48.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
@@ -750,7 +750,7 @@
   {
     "datetime": "Thu, 12/31, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIZZ -3.5, O/U 41.5",
+    "odds": "MIZZ -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Baylor",
@@ -860,7 +860,7 @@
   {
     "datetime": "Sat, 1/2, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MEM -3.5, O/U 56.5",
+    "odds": "MEM -7, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "Memphis",
