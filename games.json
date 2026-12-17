@@ -2,7 +2,7 @@
   {
     "datetime": "Fri, 12/18, 10:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "CONN -2.5, O/U 68.5",
+    "odds": "CONN -2, O/U 68.5",
     "tv": "",
     "awayTeam": {
       "name": "Connecticut",
@@ -90,7 +90,7 @@
   {
     "datetime": "Sat, 12/19, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "TEX -19, O/U 51.5",
+    "odds": "TEX -18.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Boise St.",
@@ -134,7 +134,7 @@
   {
     "datetime": "Mon, 12/21, 10:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "APP -6.5, O/U 52.5",
+    "odds": "APP -6.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Appalachian St.",
@@ -156,7 +156,7 @@
   {
     "datetime": "Mon, 12/21, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "TXST -13.5, O/U 56.5",
+    "odds": "TXST -13.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "W. Michigan",
@@ -178,7 +178,7 @@
   {
     "datetime": "Tue, 12/22, 12:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "DEL -2.5, O/U 55.5",
+    "odds": "DEL -3, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "Delaware",
@@ -200,7 +200,7 @@
   {
     "datetime": "Tue, 12/22, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "GASO -10.5, O/U 52.5",
+    "odds": "GASO -10.5, O/U 53.5",
     "tv": "",
     "awayTeam": {
       "name": "Toledo",
@@ -222,7 +222,7 @@
   {
     "datetime": "Tue, 12/22, 7:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "UW -6.5, O/U 50.5",
+    "odds": "UW -6.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Arizona St.",
@@ -244,7 +244,7 @@
   {
     "datetime": "Wed, 12/23, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LA -2.5, O/U 50.5",
+    "odds": "LA -2.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisiana",
@@ -266,7 +266,7 @@
   {
     "datetime": "Wed, 12/23, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "AFA -8.5, O/U 53.5",
+    "odds": "AFA -8.5, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "UTSA",
@@ -288,7 +288,7 @@
   {
     "datetime": "Wed, 12/23, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "ORST -2.5, O/U 65.5",
+    "odds": "ORST -2.5, O/U 66.5",
     "tv": "",
     "awayTeam": {
       "name": "Stanford",
@@ -354,7 +354,7 @@
   {
     "datetime": "Thu, 12/24, 6:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UNLV -2.5, O/U 51.5",
+    "odds": "UNLV -2.5, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "SDSU",
@@ -376,7 +376,7 @@
   {
     "datetime": "Sat, 12/26, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "NW -1.5, O/U 42.5",
+    "odds": "NW -1.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Virginia",
@@ -398,7 +398,7 @@
   {
     "datetime": "Sat, 12/26, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "JMU -3.5, O/U 51.5",
+    "odds": "JMU -4.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "James Madison",
@@ -442,7 +442,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -3.5, O/U 48.5",
+    "odds": "MRSH -3.5, O/U 47.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
@@ -464,7 +464,7 @@
   {
     "datetime": "Sat, 12/26, 6:30 PM CDT",
     "status": "LIVE",
-    "odds": "UCF -3.5, O/U 41.5",
+    "odds": "UCF -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Minnesota",
@@ -486,7 +486,7 @@
   {
     "datetime": "Mon, 12/28, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "VT -3.5, O/U 49.5",
+    "odds": "VT -2.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Army",
@@ -508,7 +508,7 @@
   {
     "datetime": "Mon, 12/28, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ARIZ -4.5, O/U 51.5",
+    "odds": "ARIZ -5.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Duke",
@@ -618,7 +618,7 @@
   {
     "datetime": "Wed, 12/30, 2:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UK -2.5, O/U 46.5",
+    "odds": "UK -2.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
