@@ -2,7 +2,7 @@
   {
     "datetime": "Fri, 12/18, 10:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "CONN -2.5, O/U 67.5",
+    "odds": "CONN -2.5, O/U 68.5",
     "tv": "",
     "awayTeam": {
       "name": "Connecticut",
@@ -24,7 +24,7 @@
   {
     "datetime": "Fri, 12/18, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "ALA -15.5, O/U 54.5",
+    "odds": "ALA -16, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "Cincinnati",
@@ -68,7 +68,7 @@
   {
     "datetime": "Sat, 12/19, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "TENN -4.5, O/U 36.5",
+    "odds": "TENN -4, O/U 36.5",
     "tv": "",
     "awayTeam": {
       "name": "Iowa",
@@ -816,7 +816,7 @@
   {
     "datetime": "Sat, 1/2, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "OU -4, O/U 37.5",
+    "odds": "OU -3.5, O/U 37.5",
     "tv": "",
     "awayTeam": {
       "name": "Oklahoma",
@@ -838,7 +838,7 @@
   {
     "datetime": "Sat, 1/2, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MEM -7, O/U 55.5",
+    "odds": "MEM -7.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "Memphis",
