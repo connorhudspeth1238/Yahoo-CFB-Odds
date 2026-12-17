@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Wed, 12/16, 6:30 PM CDT",
+    "datetime": "Wed, 12/16 CDT",
     "status": "UPCOMING",
-    "odds": "FRES -3, O/U 56.5",
+    "odds": "FRES -30.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "South Alabama",
       "mascot": "S ALA",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/9OWnjJqt97mFjbloKOYwhQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/South_Alabama_Jaguars_500.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Fresno St.",
       "mascot": "FRES",
       "rank": "",
-      "record": "6-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/BJPZgzSUxvbgDHCHVd_VmQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaab/20181207/500x500/fresno_state.png.cf.webp"
     }
@@ -112,7 +112,7 @@
   {
     "datetime": "Sat, 12/19, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "TEX -18.5, O/U 51.5",
+    "odds": "TEX -19, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Boise St.",
@@ -178,7 +178,7 @@
   {
     "datetime": "Mon, 12/21, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "TXST -13.5, O/U 55.5",
+    "odds": "TXST -13.5, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "W. Michigan",
@@ -596,7 +596,7 @@
   {
     "datetime": "Tue, 12/29, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ORE -3.5, O/U 55.5",
+    "odds": "ORE -3.5, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "Houston",
@@ -640,7 +640,7 @@
   {
     "datetime": "Wed, 12/30, 2:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UK -3, O/U 46.5",
+    "odds": "UK -2.5, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
