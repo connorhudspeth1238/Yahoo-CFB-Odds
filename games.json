@@ -2,7 +2,7 @@
   {
     "datetime": "Fri, 12/18, 10:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "CONN -2, O/U 69.5",
+    "odds": "CONN -1.5, O/U 68.5",
     "tv": "",
     "awayTeam": {
       "name": "Connecticut",
@@ -46,7 +46,7 @@
   {
     "datetime": "Fri, 12/18, 7:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "IND -1.5, O/U 43.5",
+    "odds": "IND -1.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Indiana",
@@ -90,7 +90,7 @@
   {
     "datetime": "Sat, 12/19, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "TEX -18, O/U 51.5",
+    "odds": "TEX -17.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Boise St.",
@@ -112,7 +112,7 @@
   {
     "datetime": "Sat, 12/19, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -7, O/U 63.5",
+    "odds": "MIA -7, O/U 64.5",
     "tv": "",
     "awayTeam": {
       "name": "Texas Tech",
