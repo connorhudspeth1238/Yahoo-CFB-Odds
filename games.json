@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Fri, 12/18, 10:00 AM CDT",
+    "datetime": "Fri, 12/18 CDT",
     "status": "UPCOMING",
-    "odds": "CONN -1.5, O/U 68.5",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Connecticut",
       "mascot": "CONN",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/JoGvL1sWRsfK1JyDmPRS8Q--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181212/500x500/connecticut.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Florida Atlantic",
       "mascot": "FAU",
       "rank": "",
-      "record": "8-4",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/EK2ab8oTfr3i5Eoduk5ZFQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Florida_Atlantic_Owls_500.png.cf.webp"
     }
@@ -24,7 +24,7 @@
   {
     "datetime": "Fri, 12/18, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "ALA -16.5, O/U 54.5",
+    "odds": "ALA -15.5, O/U 54.5",
     "tv": "",
     "awayTeam": {
       "name": "Cincinnati",
@@ -464,7 +464,7 @@
   {
     "datetime": "Sat, 12/26, 6:30 PM CDT",
     "status": "LIVE",
-    "odds": "UCF -3, O/U 41.5",
+    "odds": "UCF -2.5, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Minnesota",
