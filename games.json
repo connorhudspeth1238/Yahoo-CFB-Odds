@@ -1,30 +1,30 @@
 [
   {
-    "datetime": "Sat, 12/19, 11:00 AM CDT",
-    "status": "UPCOMING",
-    "odds": "TENN -3.5, O/U 36.5",
+    "datetime": "Sat, 12/19 CDT",
+    "status": "LIVE",
+    "odds": "ABC",
     "tv": "",
     "awayTeam": {
       "name": "Iowa",
       "mascot": "IOWA",
       "rank": "11",
-      "record": "10-2",
-      "score": "",
+      "record": "",
+      "score": "11",
       "logo": "https://s.yimg.com/iu/api/res/1.2/iV8CS2TOyzxrUbnFCFo45Q--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181211/500x500/Iowa.png.cf.webp"
     },
     "homeTeam": {
       "name": "Tennessee",
       "mascot": "TENN",
       "rank": "6",
-      "record": "10-2",
-      "score": "",
+      "record": "",
+      "score": "6",
       "logo": "https://s.yimg.com/iu/api/res/1.2/PZmrntEakEZDG9It7MhXcQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/tennesee_s.png.cf.webp"
     }
   },
   {
     "datetime": "Sat, 12/19, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "TEX -17.5, O/U 51.5",
+    "odds": "TEX -18, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Boise St.",
@@ -112,7 +112,7 @@
   {
     "datetime": "Tue, 12/22, 12:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "DEL -3, O/U 55.5",
+    "odds": "DEL -2.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "Delaware",
@@ -244,7 +244,7 @@
   {
     "datetime": "Wed, 12/23, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -3, O/U 43.5",
+    "odds": "LIB -3.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Liberty",
@@ -662,7 +662,7 @@
   {
     "datetime": "Thu, 12/31, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIZZ -3, O/U 41.5",
+    "odds": "MIZZ -2.5, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Baylor",
@@ -706,7 +706,7 @@
   {
     "datetime": "Fri, 1/1, 3:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UGA -17.5, O/U 48.5",
+    "odds": "UGA -17.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "BYU",
