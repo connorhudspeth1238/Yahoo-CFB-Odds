@@ -1,46 +1,24 @@
 [
   {
-    "datetime": "Fri, 12/18, 7:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "BYU -1.5, O/U 43.5",
+    "datetime": "Fri, 12/18 CDT",
+    "status": "LIVE",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Indiana",
       "mascot": "IND",
       "rank": "9",
-      "record": "11-2",
-      "score": "",
+      "record": "",
+      "score": "9",
       "logo": "https://s.yimg.com/iu/api/res/1.2/tV0FJqQnCIXCRYT.p35k9A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20190606/500x500/indiana_s.png.cf.webp"
     },
     "homeTeam": {
       "name": "BYU",
       "mascot": "",
       "rank": "8",
-      "record": "10-2",
-      "score": "",
+      "record": "",
+      "score": "8",
       "logo": "https://s.yimg.com/iu/api/res/1.2/nTu3KeD3dHbME_YhViGdtA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/BYU_Cougars_500.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Fri, 12/18 CDT",
-    "status": "FINAL",
-    "odds": "CIN +14, O 56.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Cincinnati",
-      "mascot": "CIN",
-      "rank": "",
-      "record": "6-7",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/iG6z0madlLQBU8qdwuDc.A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/cincinnati_s.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Alabama",
-      "mascot": "ALA",
-      "rank": "13",
-      "record": "10-3",
-      "score": "13",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/wTXjifYDTv4CW9dOvKT_7w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/__Alabama_Crimson_Tide_500.png.cf.webp"
     }
   },
   {
@@ -63,6 +41,28 @@
       "record": "8-5",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/EK2ab8oTfr3i5Eoduk5ZFQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Florida_Atlantic_Owls_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Fri, 12/18 CDT",
+    "status": "FINAL",
+    "odds": "CIN +14, O 56.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Cincinnati",
+      "mascot": "CIN",
+      "rank": "",
+      "record": "6-7",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/iG6z0madlLQBU8qdwuDc.A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/cincinnati_s.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Alabama",
+      "mascot": "ALA",
+      "rank": "13",
+      "record": "10-3",
+      "score": "13",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/wTXjifYDTv4CW9dOvKT_7w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/__Alabama_Crimson_Tide_500.png.cf.webp"
     }
   },
   {
@@ -288,7 +288,7 @@
   {
     "datetime": "Wed, 12/23, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "ORST -2.5, O/U 66.5",
+    "odds": "ORST -1.5, O/U 64.5",
     "tv": "",
     "awayTeam": {
       "name": "Stanford",
