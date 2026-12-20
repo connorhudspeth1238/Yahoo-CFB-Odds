@@ -1,71 +1,5 @@
 [
   {
-    "datetime": "Sat, 12/19 CDT",
-    "status": "LIVE",
-    "odds": "TNT/",
-    "tv": "",
-    "awayTeam": {
-      "name": "Texas Tech",
-      "mascot": "TTU",
-      "rank": "10",
-      "record": "",
-      "score": "10",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/J35zOhgqgEbgsQ.R8k3Hiw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260721/500px/texastech_dbg.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Miami (FL)",
-      "mascot": "MIA",
-      "rank": "7",
-      "record": "",
-      "score": "7",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/DRdOTbhUxL8J95PvPxS6HQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/miami_fl.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sat, 12/19 CDT",
-    "status": "FINAL",
-    "odds": "IOWA +3.5, O 37.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Iowa",
-      "mascot": "IOWA",
-      "rank": "11",
-      "record": "11-2",
-      "score": "11",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/iV8CS2TOyzxrUbnFCFo45Q--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181211/500x500/Iowa.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Tennessee",
-      "mascot": "TENN",
-      "rank": "6",
-      "record": "10-3",
-      "score": "6",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/PZmrntEakEZDG9It7MhXcQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/tennesee_s.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sat, 12/19 CDT",
-    "status": "FINAL",
-    "odds": "TEX -18.5, O 51.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Boise St.",
-      "mascot": "BSU",
-      "rank": "12",
-      "record": "11-3",
-      "score": "12",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/0AQH3K6F1znfZV7iuIiEag--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/boise_state.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Texas",
-      "mascot": "TEX",
-      "rank": "5",
-      "record": "11-3",
-      "score": "5",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/nxNLVz_cKAB9yfK4H98LBw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/texas_austin_s.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Mon, 12/21, 10:00 AM CDT",
     "status": "UPCOMING",
     "odds": "APP -7, O/U 51.5",
@@ -156,7 +90,7 @@
   {
     "datetime": "Tue, 12/22, 7:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "UW -8.5, O/U 50.5",
+    "odds": "UW -8.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Arizona St.",
@@ -577,12 +511,12 @@
     "odds": "",
     "tv": "",
     "awayTeam": {
-      "name": "TBD",
-      "mascot": "",
-      "rank": "",
-      "record": "",
+      "name": "Miami (FL)",
+      "mascot": "MIA",
+      "rank": "7",
+      "record": "12-2",
       "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/W.c3ngOQgjjzZADLqGNdsQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/xe/ncaaf/teams/tbd_dbg.svg"
+      "logo": "https://s.yimg.com/iu/api/res/1.2/DRdOTbhUxL8J95PvPxS6HQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/miami_fl.png.cf.webp"
     },
     "homeTeam": {
       "name": "Utah",
@@ -965,6 +899,72 @@
       "record": "11-2",
       "score": "8",
       "logo": "https://s.yimg.com/iu/api/res/1.2/nTu3KeD3dHbME_YhViGdtA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/BYU_Cougars_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sat, 12/19 CDT",
+    "status": "FINAL",
+    "odds": "IOWA +3.5, O 37.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Iowa",
+      "mascot": "IOWA",
+      "rank": "11",
+      "record": "11-2",
+      "score": "11",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/iV8CS2TOyzxrUbnFCFo45Q--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181211/500x500/Iowa.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Tennessee",
+      "mascot": "TENN",
+      "rank": "6",
+      "record": "10-3",
+      "score": "6",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/PZmrntEakEZDG9It7MhXcQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/tennesee_s.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sat, 12/19 CDT",
+    "status": "FINAL",
+    "odds": "TEX -18.5, O 51.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Boise St.",
+      "mascot": "BSU",
+      "rank": "12",
+      "record": "11-3",
+      "score": "12",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/0AQH3K6F1znfZV7iuIiEag--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/boise_state.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Texas",
+      "mascot": "TEX",
+      "rank": "5",
+      "record": "11-3",
+      "score": "5",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/nxNLVz_cKAB9yfK4H98LBw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/texas_austin_s.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Sat, 12/19 CDT",
+    "status": "FINAL",
+    "odds": "TTU +8, O 61.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Texas Tech",
+      "mascot": "TTU",
+      "rank": "10",
+      "record": "11-3",
+      "score": "10",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/J35zOhgqgEbgsQ.R8k3Hiw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260721/500px/texastech_dbg.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Miami (FL)",
+      "mascot": "MIA",
+      "rank": "7",
+      "record": "12-2",
+      "score": "7",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/DRdOTbhUxL8J95PvPxS6HQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/miami_fl.png.cf.webp"
     }
   }
 ]
