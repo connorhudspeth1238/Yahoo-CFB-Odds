@@ -1,49 +1,5 @@
 [
   {
-    "datetime": "Mon, 12/21 CDT",
-    "status": "UPCOMING",
-    "odds": "ESPN",
-    "tv": "",
-    "awayTeam": {
-      "name": "Appalachian St.",
-      "mascot": "APP",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/ytza5gdxBr7R8AS4q7zaJw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Appalachianst_500.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Middle Tenn. St.",
-      "mascot": "MTSU",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/sEj28Zccyqk2us6luHKsyg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Middle_Tennessee_Blue_Raiders_500.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Mon, 12/21, 1:30 PM CDT",
-    "status": "UPCOMING",
-    "odds": "TXST -13.5, O/U 58.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "W. Michigan",
-      "mascot": "WMU",
-      "rank": "",
-      "record": "8-4",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/v6hwmmxQFqR4bgIOXjYOYg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20251016/500px/westernmichigan.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Texas St.",
-      "mascot": "TXST",
-      "rank": "",
-      "record": "7-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/D4vuB.dozJt.Zqa1HkZwew--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181210/500x500/texas_state.png.cf.webp"
-    }
-  },
-  {
     "datetime": "Tue, 12/22, 12:30 PM CDT",
     "status": "UPCOMING",
     "odds": "DEL -2.5, O/U 55.5",
@@ -68,7 +24,7 @@
   {
     "datetime": "Tue, 12/22, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "GASO -10.5, O/U 53.5",
+    "odds": "GASO -10.5, O/U 52.5",
     "tv": "",
     "awayTeam": {
       "name": "Toledo",
@@ -178,7 +134,7 @@
   {
     "datetime": "Wed, 12/23, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -3, O/U 44.5",
+    "odds": "LIB -3.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Liberty",
@@ -200,7 +156,7 @@
   {
     "datetime": "Thu, 12/24, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "WYO -2.5, O/U 45.5",
+    "odds": "WYO -2.5, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Wyoming",
@@ -310,7 +266,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -3.5, O/U 47.5",
+    "odds": "MRSH -3.5, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
@@ -486,7 +442,7 @@
   {
     "datetime": "Wed, 12/30, 2:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UK -2.5, O/U 44.5",
+    "odds": "UK -3, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
@@ -640,7 +596,7 @@
   {
     "datetime": "Fri, 1/1, 3:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UGA -17, O/U 49.5",
+    "odds": "UGA -17.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "BYU",
@@ -767,6 +723,50 @@
       "record": "7-5",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/BpjUNdnm2Xcx3peveL3ECQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/LSU_Tigers_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Mon, 12/21 CDT",
+    "status": "FINAL",
+    "odds": "APP -7, O 49.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Appalachian St.",
+      "mascot": "APP",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/ytza5gdxBr7R8AS4q7zaJw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Appalachianst_500.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Middle Tenn. St.",
+      "mascot": "MTSU",
+      "rank": "",
+      "record": "7-6",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/sEj28Zccyqk2us6luHKsyg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Middle_Tennessee_Blue_Raiders_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Mon, 12/21 CDT",
+    "status": "FINAL",
+    "odds": "TXST -16.5, O 59.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "W. Michigan",
+      "mascot": "WMU",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/v6hwmmxQFqR4bgIOXjYOYg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20251016/500px/westernmichigan.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Texas St.",
+      "mascot": "TXST",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/D4vuB.dozJt.Zqa1HkZwew--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181210/500x500/texas_state.png.cf.webp"
     }
   },
   {
