@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Mon, 12/21, 10:00 AM CDT",
+    "datetime": "Mon, 12/21 CDT",
     "status": "UPCOMING",
-    "odds": "APP -7, O/U 51.5",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Appalachian St.",
       "mascot": "APP",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/ytza5gdxBr7R8AS4q7zaJw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Appalachianst_500.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Middle Tenn. St.",
       "mascot": "MTSU",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/sEj28Zccyqk2us6luHKsyg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Middle_Tennessee_Blue_Raiders_500.png.cf.webp"
     }
@@ -24,7 +24,7 @@
   {
     "datetime": "Mon, 12/21, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "TXST -13.5, O/U 56.5",
+    "odds": "TXST -13.5, O/U 58.5",
     "tv": "",
     "awayTeam": {
       "name": "W. Michigan",
@@ -90,7 +90,7 @@
   {
     "datetime": "Tue, 12/22, 7:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "UW -8.5, O/U 49.5",
+    "odds": "UW -9.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Arizona St.",
@@ -178,7 +178,7 @@
   {
     "datetime": "Wed, 12/23, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -3, O/U 43.5",
+    "odds": "LIB -3, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Liberty",
