@@ -1,36 +1,14 @@
 [
   {
-    "datetime": "Tue, 12/22, 12:30 PM CDT",
+    "datetime": "Tue, 12/22 CDT",
     "status": "UPCOMING",
-    "odds": "DEL -3.5, O/U 58.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Delaware",
-      "mascot": "DEL",
-      "rank": "",
-      "record": "6-6",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/4h2XEB0Nt7mIGtfhIx5Crw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/Delaware_Fightin__Blue_Hens_500.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Miami (OH)",
-      "mascot": "",
-      "rank": "",
-      "record": "8-4",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/_N2Pvw_rLVg2a98e_kzXoQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/miami_oh.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Tue, 12/22, 4:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "GASO -10.5, O/U 51.5",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Toledo",
       "mascot": "TOL",
       "rank": "",
-      "record": "11-2",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/vdw_yofiu..U8QWCLnnamA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/toledo_s.png.cf.webp"
     },
@@ -38,7 +16,7 @@
       "name": "Georgia Southern",
       "mascot": "GASO",
       "rank": "",
-      "record": "9-4",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/mpOeJF6AoPclq4rwawJXcg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/georgia_southern.png.cf.webp"
     }
@@ -63,6 +41,28 @@
       "record": "8-4",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/67ZtL2lxma2u7mzCzlgB8A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/washington.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Tue, 12/22 CDT",
+    "status": "FINAL",
+    "odds": "M-OH +4.5, U 58.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Delaware",
+      "mascot": "DEL",
+      "rank": "",
+      "record": "6-7",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/4h2XEB0Nt7mIGtfhIx5Crw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/Delaware_Fightin__Blue_Hens_500.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Miami (OH)",
+      "mascot": "",
+      "rank": "",
+      "record": "9-4",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/_N2Pvw_rLVg2a98e_kzXoQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/miami_oh.png.cf.webp"
     }
   },
   {
@@ -156,7 +156,7 @@
   {
     "datetime": "Thu, 12/24, 1:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "WYO -2, O/U 46.5",
+    "odds": "WYO -1.5, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Wyoming",
