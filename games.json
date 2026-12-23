@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Wed, 12/23, 1:00 PM CDT",
+    "datetime": "Wed, 12/23 CDT",
     "status": "UPCOMING",
-    "odds": "LA -5.5, O/U 48.5",
+    "odds": "LA -7, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisiana",
       "mascot": "",
       "rank": "",
-      "record": "9-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/LkHkmsnIUybJ_0_e.ExvAA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/la_lafayette.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Jacksonville St.",
       "mascot": "JVST",
       "rank": "",
-      "record": "10-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/cA3cedvBflRotYp._QE4Sw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20251016/500px/jaxstate.png.cf.webp"
     }
@@ -112,7 +112,7 @@
   {
     "datetime": "Thu, 12/24, 6:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UNLV -2.5, O/U 50.5",
+    "odds": "UNLV -3, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "SDSU",
@@ -200,7 +200,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -3.5, O/U 45.5",
+    "odds": "MRSH -3.5, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
