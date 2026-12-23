@@ -2,7 +2,7 @@
   {
     "datetime": "Wed, 12/23, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LA -3.5, O/U 48.5",
+    "odds": "LA -5.5, O/U 48.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisiana",
@@ -24,7 +24,7 @@
   {
     "datetime": "Wed, 12/23, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "AFA -10, O/U 54.5",
+    "odds": "AFA -9.5, O/U 52.5",
     "tv": "",
     "awayTeam": {
       "name": "UTSA",
@@ -68,7 +68,7 @@
   {
     "datetime": "Wed, 12/23, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "LIB -3.5, O/U 43.5",
+    "odds": "LIB -3, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Liberty",
@@ -134,7 +134,7 @@
   {
     "datetime": "Sat, 12/26, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "NW -2.5, O/U 43.5",
+    "odds": "NW -2.5, O/U 42.5",
     "tv": "",
     "awayTeam": {
       "name": "Virginia",
@@ -200,7 +200,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -3.5, O/U 46.5",
+    "odds": "MRSH -3.5, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
@@ -332,7 +332,7 @@
   {
     "datetime": "Tue, 12/29, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ORE -3, O/U 56.5",
+    "odds": "ORE -3.5, O/U 56.5",
     "tv": "",
     "awayTeam": {
       "name": "Houston",
@@ -376,7 +376,7 @@
   {
     "datetime": "Wed, 12/30, 2:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UK -3, O/U 44.5",
+    "odds": "UK -3, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
@@ -442,7 +442,7 @@
   {
     "datetime": "Thu, 12/31, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UCLA -4.5, O/U 48.5",
+    "odds": "UCLA -4.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "SMU",
@@ -596,7 +596,7 @@
   {
     "datetime": "Sat, 1/2, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MEM -7.5, O/U 55.5",
+    "odds": "MEM -8.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "Memphis",
