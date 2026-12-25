@@ -24,7 +24,7 @@
   {
     "datetime": "Sat, 12/26, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "JMU -5.5, O/U 51.5",
+    "odds": "JMU -6, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "James Madison",
@@ -46,7 +46,7 @@
   {
     "datetime": "Sat, 12/26, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "UNC -6.5, O/U 47.5",
+    "odds": "UNC -7, O/U 47.5",
     "tv": "",
     "awayTeam": {
       "name": "Illinois",
@@ -68,7 +68,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -3.5, O/U 45.5",
+    "odds": "MRSH -3.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
@@ -156,7 +156,7 @@
   {
     "datetime": "Tue, 12/29, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "SC -15.5, O/U 46.5",
+    "odds": "SC -15, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "East Carolina",
