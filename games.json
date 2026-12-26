@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Sat, 12/26, 11:00 AM CDT",
+    "datetime": "Sat, 12/26 CDT",
     "status": "UPCOMING",
-    "odds": "NW -2.5, O/U 43.5",
+    "odds": "ABC",
     "tv": "",
     "awayTeam": {
       "name": "Virginia",
       "mascot": "UVA",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/2JHcCbus6uxH87RSwBcQzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/virginia_500.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Northwestern",
       "mascot": "",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/si_iGd2shYf_Coz8hNrQAQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/northwestern.png.cf.webp"
     }
@@ -24,7 +24,7 @@
   {
     "datetime": "Sat, 12/26, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "JMU -7.5, O/U 50.5",
+    "odds": "JMU -10.5, O/U 48.5",
     "tv": "",
     "awayTeam": {
       "name": "James Madison",
@@ -46,7 +46,7 @@
   {
     "datetime": "Sat, 12/26, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "UNC -7.5, O/U 47.5",
+    "odds": "UNC -7.5, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Illinois",
@@ -68,7 +68,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -4, O/U 43.5",
+    "odds": "MRSH -4.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
@@ -112,7 +112,7 @@
   {
     "datetime": "Mon, 12/28, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "VT -1.5, O/U 48.5",
+    "odds": "VT -1.5, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Army",
@@ -134,7 +134,7 @@
   {
     "datetime": "Mon, 12/28, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ARIZ -5.5, O/U 51.5",
+    "odds": "ARIZ -6.5, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Duke",
@@ -244,7 +244,7 @@
   {
     "datetime": "Wed, 12/30, 2:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UK -3, O/U 45.5",
+    "odds": "UK -3.5, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
@@ -310,7 +310,7 @@
   {
     "datetime": "Thu, 12/31, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UCLA -4.5, O/U 49.5",
+    "odds": "UCLA -6.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "SMU",
