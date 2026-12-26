@@ -2,35 +2,13 @@
   {
     "datetime": "Sat, 12/26 CDT",
     "status": "UPCOMING",
-    "odds": "ABC",
-    "tv": "",
-    "awayTeam": {
-      "name": "Virginia",
-      "mascot": "UVA",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/2JHcCbus6uxH87RSwBcQzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/virginia_500.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Northwestern",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/si_iGd2shYf_Coz8hNrQAQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/northwestern.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Sat, 12/26, 1:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "JMU -10.5, O/U 48.5",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "James Madison",
       "mascot": "JMU",
       "rank": "",
-      "record": "9-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/Q4F1DlcJ1dKm16gy_ZTILA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/james_madison.png.cf.webp"
     },
@@ -38,21 +16,21 @@
       "name": "Pittsburgh",
       "mascot": "PITT",
       "rank": "",
-      "record": "6-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/bHfsCE_b5kpST_nEMngqdg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20200226/500x500/pittsburgh.png.cf.webp"
     }
   },
   {
-    "datetime": "Sat, 12/26, 2:30 PM CDT",
-    "status": "UPCOMING",
-    "odds": "UNC -7.5, O/U 46.5",
+    "datetime": "Sat, 12/26 CDT",
+    "status": "LIVE",
+    "odds": "ABC",
     "tv": "",
     "awayTeam": {
       "name": "Illinois",
       "mascot": "ILL",
       "rank": "",
-      "record": "6-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/YqJT9IPWbFr8j4PsgUwjSA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/Illinois_Fighting_Illini500.png.cf.webp"
     },
@@ -60,7 +38,7 @@
       "name": "N. Carolina",
       "mascot": "UNC",
       "rank": "",
-      "record": "6-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/IilFpk7.7UN0NFSO7lPRuQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181207/500x500/north_carolina.png.cf.webp"
     }
@@ -68,7 +46,7 @@
   {
     "datetime": "Sat, 12/26, 4:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MRSH -4.5, O/U 43.5",
+    "odds": "MRSH -7, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Marshall",
@@ -90,7 +68,7 @@
   {
     "datetime": "Sat, 12/26, 6:30 PM CDT",
     "status": "LIVE",
-    "odds": "UCF -3.5, O/U 41.5",
+    "odds": "UCF -3, O/U 41.5",
     "tv": "",
     "awayTeam": {
       "name": "Minnesota",
@@ -110,9 +88,31 @@
     }
   },
   {
+    "datetime": "Sat, 12/26 CDT",
+    "status": "FINAL",
+    "odds": "NW +1.5, U 46.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Virginia",
+      "mascot": "UVA",
+      "rank": "",
+      "record": "7-6",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/2JHcCbus6uxH87RSwBcQzg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/virginia_500.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Northwestern",
+      "mascot": "",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/si_iGd2shYf_Coz8hNrQAQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/northwestern.png.cf.webp"
+    }
+  },
+  {
     "datetime": "Mon, 12/28, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "VT -1.5, O/U 46.5",
+    "odds": "VT -1.5, O/U 46",
     "tv": "",
     "awayTeam": {
       "name": "Army",
@@ -200,7 +200,7 @@
   {
     "datetime": "Tue, 12/29, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ORE -3.5, O/U 57.5",
+    "odds": "ORE -3.5, O/U 59.5",
     "tv": "",
     "awayTeam": {
       "name": "Houston",
@@ -332,7 +332,7 @@
   {
     "datetime": "Thu, 12/31, 2:45 PM CDT",
     "status": "UPCOMING",
-    "odds": "USC -1.5, O/U 62.5",
+    "odds": "USC -1.5, O/U 63.5",
     "tv": "",
     "awayTeam": {
       "name": "USC",
