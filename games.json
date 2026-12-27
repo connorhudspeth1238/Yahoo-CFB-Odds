@@ -2,7 +2,7 @@
   {
     "datetime": "Mon, 12/28, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "VT -1.5, O/U 45.5",
+    "odds": "ARMY -1.5, O/U 45.5",
     "tv": "",
     "awayTeam": {
       "name": "Army",
@@ -24,7 +24,7 @@
   {
     "datetime": "Mon, 12/28, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ARIZ -6.5, O/U 51.5",
+    "odds": "ARIZ -7, O/U 51.5",
     "tv": "",
     "awayTeam": {
       "name": "Duke",
@@ -46,7 +46,7 @@
   {
     "datetime": "Tue, 12/29, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "SC -15, O/U 47.5",
+    "odds": "SC -14.5, O/U 47.5",
     "tv": "",
     "awayTeam": {
       "name": "East Carolina",
@@ -222,7 +222,7 @@
   {
     "datetime": "Thu, 12/31, 2:45 PM CDT",
     "status": "UPCOMING",
-    "odds": "USC -1.5, O/U 63.5",
+    "odds": "USC -1.5, O/U 64.5",
     "tv": "",
     "awayTeam": {
       "name": "USC",
