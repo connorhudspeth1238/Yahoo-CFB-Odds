@@ -1,14 +1,14 @@
 [
   {
-    "datetime": "Mon, 12/28, 1:00 PM CDT",
+    "datetime": "Mon, 12/28 CDT",
     "status": "UPCOMING",
-    "odds": "ARMY -3.5, O/U 43.5",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Army",
       "mascot": "ARMY",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/eIn98_fgD2b5f0ZrL89o1g--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181126/500x500/army.png.cf.webp"
     },
@@ -16,7 +16,7 @@
       "name": "Virginia Tech",
       "mascot": "",
       "rank": "",
-      "record": "6-6",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/v6rYEi8Ce4TKSTZokqSorA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181205/500x500/virginia_tech.png.cf.webp"
     }
@@ -24,7 +24,7 @@
   {
     "datetime": "Mon, 12/28, 4:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ARIZ -10, O/U 50.5",
+    "odds": "ARIZ -12.5, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "Duke",
@@ -46,7 +46,7 @@
   {
     "datetime": "Tue, 12/29, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "SC -14.5, O/U 47.5",
+    "odds": "SC -14, O/U 47.5",
     "tv": "",
     "awayTeam": {
       "name": "East Carolina",
@@ -90,7 +90,7 @@
   {
     "datetime": "Tue, 12/29, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ORE -3.5, O/U 59.5",
+    "odds": "ORE -3.5, O/U 60.5",
     "tv": "",
     "awayTeam": {
       "name": "Houston",
@@ -112,7 +112,7 @@
   {
     "datetime": "Wed, 12/30, 10:30 AM CDT",
     "status": "UPCOMING",
-    "odds": "AUB -7.5, O/U 49.5",
+    "odds": "AUB -10.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisville",
@@ -134,7 +134,7 @@
   {
     "datetime": "Wed, 12/30, 2:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UK -3.5, O/U 45.5",
+    "odds": "UK -4.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
@@ -200,7 +200,7 @@
   {
     "datetime": "Thu, 12/31, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UCLA -6.5, O/U 49.5",
+    "odds": "UCLA -7.5, O/U 48.5",
     "tv": "",
     "awayTeam": {
       "name": "SMU",
@@ -222,7 +222,7 @@
   {
     "datetime": "Thu, 12/31, 2:45 PM CDT",
     "status": "UPCOMING",
-    "odds": "USC -1.5, O/U 64.5",
+    "odds": "USC -1.5, O/U 66.5",
     "tv": "",
     "awayTeam": {
       "name": "USC",
@@ -354,7 +354,7 @@
   {
     "datetime": "Sat, 1/2, 2:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MEM -8.5, O/U 55.5",
+    "odds": "MEM -10.5, O/U 55.5",
     "tv": "",
     "awayTeam": {
       "name": "Memphis",
