@@ -1,36 +1,14 @@
 [
   {
     "datetime": "Tue, 12/29 CDT",
-    "status": "UPCOMING",
+    "status": "LIVE",
     "odds": "ESPN",
-    "tv": "",
-    "awayTeam": {
-      "name": "East Carolina",
-      "mascot": "ECU",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/zM8ONXAvcPaHps4gwdk6iA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181207/500x500/east_carolina.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "South Carolina",
-      "mascot": "",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/Yyb6Bq4rpLlMoCzPk0so6A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/south_carolina.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Tue, 12/29, 4:30 PM CDT",
-    "status": "UPCOMING",
-    "odds": "CLEM -4.5, O/U 49.5",
     "tv": "",
     "awayTeam": {
       "name": "Oklahoma St.",
       "mascot": "OKST",
       "rank": "",
-      "record": "8-4",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/Vt1oqKFC1Hm.OCHdUhSeWQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20250409/500px/oklahomast.png.cf.webp"
     },
@@ -38,7 +16,7 @@
       "name": "Clemson",
       "mascot": "CLEM",
       "rank": "",
-      "record": "8-4",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/Yg8UCyJFCBg08WWPwmr3KQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181214/500x500/Clemson_s.png.cf.webp"
     }
@@ -46,7 +24,7 @@
   {
     "datetime": "Tue, 12/29, 8:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "ORE -4.5, O/U 60.5",
+    "odds": "ORE -6, O/U 59.5",
     "tv": "",
     "awayTeam": {
       "name": "Houston",
@@ -66,9 +44,31 @@
     }
   },
   {
+    "datetime": "Tue, 12/29 CDT",
+    "status": "FINAL",
+    "odds": "ECU +14.5, O 48.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "East Carolina",
+      "mascot": "ECU",
+      "rank": "",
+      "record": "7-6",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/zM8ONXAvcPaHps4gwdk6iA--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181207/500x500/east_carolina.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "South Carolina",
+      "mascot": "",
+      "rank": "",
+      "record": "7-6",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/Yyb6Bq4rpLlMoCzPk0so6A--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/south_carolina.png.cf.webp"
+    }
+  },
+  {
     "datetime": "Wed, 12/30, 10:30 AM CDT",
     "status": "UPCOMING",
-    "odds": "AUB -13.5, O/U 49.5",
+    "odds": "AUB -13.5, O/U 50.5",
     "tv": "",
     "awayTeam": {
       "name": "Louisville",
@@ -90,7 +90,7 @@
   {
     "datetime": "Wed, 12/30, 2:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UK -4, O/U 44.5",
+    "odds": "UK -1.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
@@ -112,7 +112,7 @@
   {
     "datetime": "Wed, 12/30, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -1, O/U 61.5",
+    "odds": "MIA -1.5, O/U 63.5",
     "tv": "",
     "awayTeam": {
       "name": "Miami (FL)",
@@ -288,7 +288,7 @@
   {
     "datetime": "Sat, 1/2, 11:00 AM CDT",
     "status": "UPCOMING",
-    "odds": "OU -2.5, O/U 37.5",
+    "odds": "OU -2.5, O/U 38.5",
     "tv": "",
     "awayTeam": {
       "name": "Oklahoma",
