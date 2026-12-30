@@ -1,36 +1,14 @@
 [
   {
-    "datetime": "Wed, 12/30, 10:30 AM CDT",
+    "datetime": "Wed, 12/30 CDT",
     "status": "UPCOMING",
-    "odds": "AUB -14.5, O/U 50.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Louisville",
-      "mascot": "LOU",
-      "rank": "",
-      "record": "8-4",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/Js1VUrzmUehtYyjXsb4x8w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181212/500x500/Louisville.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Auburn",
-      "mascot": "AUB",
-      "rank": "23",
-      "record": "8-4",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/zpZOF87r_AnJ3rKpJq2MCQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181126/500x500/auburn.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Wed, 12/30, 2:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "UK -1.5, O/U 43.5",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "Penn St.",
       "mascot": "PSU",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/jaJNv0uhvhtZYw0Yq9vrzw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/penn_state.png.cf.webp"
     },
@@ -38,7 +16,7 @@
       "name": "Kentucky",
       "mascot": "",
       "rank": "24",
-      "record": "8-4",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/e.xzkT88ZsFjH_o7cmottw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/kentucky.png.cf.webp"
     }
@@ -46,7 +24,7 @@
   {
     "datetime": "Wed, 12/30, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIA -1, O/U 62.5",
+    "odds": "MIA -1, O/U 61.5",
     "tv": "",
     "awayTeam": {
       "name": "Miami (FL)",
@@ -63,6 +41,28 @@
       "record": "13-0",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/fJ6MVjrTbHLltb.3jsbLvw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Utah_Utes_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Wed, 12/30 CDT",
+    "status": "FINAL",
+    "odds": "AUB -14.5, O 52.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Louisville",
+      "mascot": "LOU",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/Js1VUrzmUehtYyjXsb4x8w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181212/500x500/Louisville.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Auburn",
+      "mascot": "AUB",
+      "rank": "23",
+      "record": "9-4",
+      "score": "23",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/zpZOF87r_AnJ3rKpJq2MCQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181126/500x500/auburn.png.cf.webp"
     }
   },
   {
@@ -90,7 +90,7 @@
   {
     "datetime": "Thu, 12/31, 1:00 PM CDT",
     "status": "UPCOMING",
-    "odds": "UCLA -7.5, O/U 49.5",
+    "odds": "UCLA -8.5, O/U 48.5",
     "tv": "",
     "awayTeam": {
       "name": "SMU",
@@ -266,7 +266,7 @@
   {
     "datetime": "Sat, 1/2, 3:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "NDSU -10, O/U 44.5",
+    "odds": "NDSU -9.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Ohio",
