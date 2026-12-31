@@ -2,35 +2,13 @@
   {
     "datetime": "Wed, 12/30 CDT",
     "status": "UPCOMING",
-    "odds": "ESPN",
-    "tv": "",
-    "awayTeam": {
-      "name": "Penn St.",
-      "mascot": "PSU",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/jaJNv0uhvhtZYw0Yq9vrzw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/penn_state.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Kentucky",
-      "mascot": "",
-      "rank": "24",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/e.xzkT88ZsFjH_o7cmottw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/kentucky.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Wed, 12/30, 6:30 PM CDT",
-    "status": "UPCOMING",
-    "odds": "MIA -1, O/U 61.5",
+    "odds": "MIA +1.5, O/U 57.5",
     "tv": "",
     "awayTeam": {
       "name": "Miami (FL)",
       "mascot": "MIA",
       "rank": "7",
-      "record": "12-2",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/DRdOTbhUxL8J95PvPxS6HQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181127/500X500/miami_fl.png.cf.webp"
     },
@@ -38,7 +16,7 @@
       "name": "Utah",
       "mascot": "UTAH",
       "rank": "2",
-      "record": "13-0",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/fJ6MVjrTbHLltb.3jsbLvw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Utah_Utes_500.png.cf.webp"
     }
@@ -63,6 +41,28 @@
       "record": "9-4",
       "score": "23",
       "logo": "https://s.yimg.com/iu/api/res/1.2/zpZOF87r_AnJ3rKpJq2MCQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181126/500x500/auburn.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Wed, 12/30 CDT",
+    "status": "FINAL",
+    "odds": "PSU +2.5, O 44.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Penn St.",
+      "mascot": "PSU",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/jaJNv0uhvhtZYw0Yq9vrzw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/penn_state.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Kentucky",
+      "mascot": "",
+      "rank": "24",
+      "record": "8-5",
+      "score": "24",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/e.xzkT88ZsFjH_o7cmottw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/kentucky.png.cf.webp"
     }
   },
   {
@@ -112,7 +112,7 @@
   {
     "datetime": "Thu, 12/31, 2:45 PM CDT",
     "status": "UPCOMING",
-    "odds": "MISS -3.5, O/U 67.5",
+    "odds": "MISS -3.5, O/U 68.5",
     "tv": "",
     "awayTeam": {
       "name": "USC",
@@ -134,7 +134,7 @@
   {
     "datetime": "Thu, 12/31, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIZZ -2.5, O/U 42.5",
+    "odds": "MIZZ -2.5, O/U 43.5",
     "tv": "",
     "awayTeam": {
       "name": "Baylor",
