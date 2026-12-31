@@ -1,36 +1,14 @@
 [
   {
-    "datetime": "Thu, 12/31, 11:00 AM CDT",
+    "datetime": "Thu, 12/31 CDT",
     "status": "UPCOMING",
-    "odds": "FLA -2, O/U 48.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Florida",
-      "mascot": "FLA",
-      "rank": "19",
-      "record": "8-4",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/46r7sW0aBIq8xE9n_i2tlw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/florida.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Nebraska",
-      "mascot": "NEB",
-      "rank": "",
-      "record": "7-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/ZEU_G462krQ_8MEaZD8pVg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/nebraska.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Thu, 12/31, 1:00 PM CDT",
-    "status": "UPCOMING",
-    "odds": "UCLA -10.5, O/U 48.5",
+    "odds": "CBS",
     "tv": "",
     "awayTeam": {
       "name": "SMU",
       "mascot": "",
       "rank": "",
-      "record": "7-5",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/wqmpYmc2rLxuLwEieyB6Eg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230830/500x500/SMU.png.cf.webp"
     },
@@ -38,21 +16,21 @@
       "name": "UCLA",
       "mascot": "",
       "rank": "15",
-      "record": "10-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/2jhGlSecRBIz63RSnP7ewQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181206/500x500/ucla.png.cf.webp"
     }
   },
   {
-    "datetime": "Thu, 12/31, 2:45 PM CDT",
+    "datetime": "Thu, 12/31 CDT",
     "status": "UPCOMING",
-    "odds": "MISS -6.5, O/U 69.5",
+    "odds": "ESPN",
     "tv": "",
     "awayTeam": {
       "name": "USC",
       "mascot": "",
       "rank": "12",
-      "record": "9-3",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/X9zTDz1fuuxTvp4J0O9qSg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/usc.png.cf.webp"
     },
@@ -60,7 +38,7 @@
       "name": "Mississippi",
       "mascot": "MISS",
       "rank": "21",
-      "record": "8-4",
+      "record": "",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/x1qfbI1ZruVkkM4bD1rF2w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/Ole_Miss_Rebels_500.png.cf.webp"
     }
@@ -68,7 +46,7 @@
   {
     "datetime": "Thu, 12/31, 6:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "MIZZ -2.5, O/U 44.5",
+    "odds": "MIZZ -3.5, O/U 46.5",
     "tv": "",
     "awayTeam": {
       "name": "Baylor",
@@ -85,6 +63,28 @@
       "record": "7-5",
       "score": "",
       "logo": "https://s.yimg.com/iu/api/res/1.2/36LgNj4qJwBUnb3i.y7aOg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181126/500x500/missouri.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "Thu, 12/31 CDT",
+    "status": "FINAL",
+    "odds": "NEB +1.5, U 48.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Florida",
+      "mascot": "FLA",
+      "rank": "19",
+      "record": "8-5",
+      "score": "19",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/46r7sW0aBIq8xE9n_i2tlw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/florida.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Nebraska",
+      "mascot": "NEB",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/ZEU_G462krQ_8MEaZD8pVg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/nebraska.png.cf.webp"
     }
   },
   {
@@ -200,7 +200,7 @@
   {
     "datetime": "Sat, 1/2, 3:30 PM CDT",
     "status": "UPCOMING",
-    "odds": "NDSU -9.5, O/U 44.5",
+    "odds": "NDSU -10, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Ohio",
