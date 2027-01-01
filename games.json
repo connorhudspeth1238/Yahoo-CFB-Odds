@@ -1,96 +1,8 @@
 [
   {
-    "datetime": "Thu, 12/31 CDT",
-    "status": "UPCOMING",
-    "odds": "MIZZ -5.5, O/U 57.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Baylor",
-      "mascot": "BAY",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/HA8r92fhvfa9KY9QzAzq1w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaab/20211221/500x500/Baylor-Bears.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Missouri",
-      "mascot": "MIZZ",
-      "rank": "",
-      "record": "",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/36LgNj4qJwBUnb3i.y7aOg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181126/500x500/missouri.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Thu, 12/31 CDT",
-    "status": "FINAL",
-    "odds": "NEB +1.5, U 48.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "Florida",
-      "mascot": "FLA",
-      "rank": "19",
-      "record": "8-5",
-      "score": "19",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/46r7sW0aBIq8xE9n_i2tlw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/florida.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Nebraska",
-      "mascot": "NEB",
-      "rank": "",
-      "record": "8-5",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/ZEU_G462krQ_8MEaZD8pVg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/nebraska.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Thu, 12/31 CDT",
-    "status": "FINAL",
-    "odds": "UCLA -10.5, U 48.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "SMU",
-      "mascot": "",
-      "rank": "",
-      "record": "7-6",
-      "score": "",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/wqmpYmc2rLxuLwEieyB6Eg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230830/500x500/SMU.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "UCLA",
-      "mascot": "",
-      "rank": "15",
-      "record": "11-3",
-      "score": "15",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/2jhGlSecRBIz63RSnP7ewQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181206/500x500/ucla.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Thu, 12/31 CDT",
-    "status": "FINAL",
-    "odds": "MISS -7.5, U 71.5",
-    "tv": "",
-    "awayTeam": {
-      "name": "USC",
-      "mascot": "",
-      "rank": "12",
-      "record": "9-4",
-      "score": "12",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/X9zTDz1fuuxTvp4J0O9qSg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/usc.png.cf.webp"
-    },
-    "homeTeam": {
-      "name": "Mississippi",
-      "mascot": "MISS",
-      "rank": "21",
-      "record": "9-4",
-      "score": "21",
-      "logo": "https://s.yimg.com/iu/api/res/1.2/x1qfbI1ZruVkkM4bD1rF2w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/Ole_Miss_Rebels_500.png.cf.webp"
-    }
-  },
-  {
-    "datetime": "Fri, 1/1, 11:00 AM CDT",
+    "datetime": "",
     "status": "LIVE",
-    "odds": "ND -10.5, O/U 43.5",
+    "odds": "ND -10.5, O/U 44.5",
     "tv": "",
     "awayTeam": {
       "name": "Iowa",
@@ -110,7 +22,7 @@
     }
   },
   {
-    "datetime": "Fri, 1/1, 3:00 PM CDT",
+    "datetime": "",
     "status": "UPCOMING",
     "odds": "UGA -17.5, O/U 49.5",
     "tv": "",
@@ -132,7 +44,7 @@
     }
   },
   {
-    "datetime": "Fri, 1/1, 7:00 PM CDT",
+    "datetime": "",
     "status": "UPCOMING",
     "odds": "TEX -3.5, O/U 43.5",
     "tv": "",
@@ -154,7 +66,7 @@
     }
   },
   {
-    "datetime": "Sat, 1/2, 11:00 AM CDT",
+    "datetime": "",
     "status": "UPCOMING",
     "odds": "OU -2.5, O/U 38.5",
     "tv": "",
@@ -176,7 +88,7 @@
     }
   },
   {
-    "datetime": "Sat, 1/2, 2:30 PM CDT",
+    "datetime": "",
     "status": "UPCOMING",
     "odds": "MEM -10.5, O/U 54.5",
     "tv": "",
@@ -198,7 +110,7 @@
     }
   },
   {
-    "datetime": "Sat, 1/2, 3:30 PM CDT",
+    "datetime": "",
     "status": "UPCOMING",
     "odds": "NDSU -10, O/U 44.5",
     "tv": "",
@@ -220,7 +132,7 @@
     }
   },
   {
-    "datetime": "Sat, 1/2, 6:30 PM CDT",
+    "datetime": "",
     "status": "UPCOMING",
     "odds": "LSU -6.5, O/U 52.5",
     "tv": "",
@@ -242,7 +154,7 @@
     }
   },
   {
-    "datetime": "Fri, 1/15, 6:30 PM CDT",
+    "datetime": "",
     "status": "UPCOMING",
     "odds": "",
     "tv": "",
@@ -264,7 +176,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/15 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "TLSA -3.5, U 56.5",
     "tv": "",
@@ -286,7 +198,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/15 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "BUFF +13.5, O 56.5",
     "tv": "",
@@ -308,7 +220,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/16 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "FRES -2.5, U 56.5",
     "tv": "",
@@ -330,7 +242,7 @@
     }
   },
   {
-    "datetime": "Fri, 12/18 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "CONN -1, U 69.5",
     "tv": "",
@@ -352,7 +264,7 @@
     }
   },
   {
-    "datetime": "Fri, 12/18 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "CIN +14, O 56.5",
     "tv": "",
@@ -374,7 +286,7 @@
     }
   },
   {
-    "datetime": "Fri, 12/18 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "BYU -1.5, O 43.5",
     "tv": "",
@@ -396,7 +308,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/19 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "IOWA +3.5, O 37.5",
     "tv": "",
@@ -418,7 +330,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/19 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "TEX -18.5, O 51.5",
     "tv": "",
@@ -440,7 +352,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/19 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "TTU +8, O 61.5",
     "tv": "",
@@ -462,7 +374,7 @@
     }
   },
   {
-    "datetime": "Mon, 12/21 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "APP -7, O 49.5",
     "tv": "",
@@ -484,7 +396,7 @@
     }
   },
   {
-    "datetime": "Mon, 12/21 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "TXST -16.5, O 59.5",
     "tv": "",
@@ -506,7 +418,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/22 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "M-OH +4.5, U 58.5",
     "tv": "",
@@ -528,7 +440,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/22 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "TOL +13.5, U 50.5",
     "tv": "",
@@ -550,7 +462,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/22 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "UW -9.5, O 47.5",
     "tv": "",
@@ -572,7 +484,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/23 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "JVST +6.5, O 48.5",
     "tv": "",
@@ -594,7 +506,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/23 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "AFA -9.5, U 52.5",
     "tv": "",
@@ -616,7 +528,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/23 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "STAN +1.5, O 65.5",
     "tv": "",
@@ -638,7 +550,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/23 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "UNM +1.5, O 45.5",
     "tv": "",
@@ -660,7 +572,7 @@
     }
   },
   {
-    "datetime": "Thu, 12/24 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "WYO -1.5, O 45.5",
     "tv": "",
@@ -682,7 +594,7 @@
     }
   },
   {
-    "datetime": "Thu, 12/24 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "UNLV -7, O 50.5",
     "tv": "",
@@ -704,7 +616,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/26 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "NW +1.5, U 46.5",
     "tv": "",
@@ -726,7 +638,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/26 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "JMU -11.5, O 47.5",
     "tv": "",
@@ -748,7 +660,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/26 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "ILL +9.5, O 45.5",
     "tv": "",
@@ -770,7 +682,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/26 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "MRSH -7, O 43.5",
     "tv": "",
@@ -792,7 +704,7 @@
     }
   },
   {
-    "datetime": "Sat, 12/26 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "UCF -3.5, U 41.5",
     "tv": "",
@@ -814,7 +726,7 @@
     }
   },
   {
-    "datetime": "Mon, 12/28 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "ARMY -3.5, O 38.5",
     "tv": "",
@@ -836,7 +748,7 @@
     }
   },
   {
-    "datetime": "Mon, 12/28 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "DUKE +12.5, U 50.5",
     "tv": "",
@@ -858,7 +770,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/29 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "ECU +14.5, O 48.5",
     "tv": "",
@@ -880,7 +792,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/29 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "OKST +5.5, O 48.5",
     "tv": "",
@@ -902,7 +814,7 @@
     }
   },
   {
-    "datetime": "Tue, 12/29 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "ORE -6, U 60.5",
     "tv": "",
@@ -924,7 +836,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/30 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "AUB -14.5, O 52.5",
     "tv": "",
@@ -946,7 +858,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/30 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "PSU +2.5, O 44.5",
     "tv": "",
@@ -968,7 +880,7 @@
     }
   },
   {
-    "datetime": "Wed, 12/30 CDT",
+    "datetime": "",
     "status": "FINAL",
     "odds": "UTAH +1.5, U 60.5",
     "tv": "",
@@ -987,6 +899,94 @@
       "record": "14-0",
       "score": "2",
       "logo": "https://s.yimg.com/iu/api/res/1.2/fJ6MVjrTbHLltb.3jsbLvw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260701/Utah_Utes_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "",
+    "status": "FINAL",
+    "odds": "NEB +1.5, U 48.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Florida",
+      "mascot": "FLA",
+      "rank": "19",
+      "record": "8-5",
+      "score": "19",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/46r7sW0aBIq8xE9n_i2tlw--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181217/500x500/florida.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Nebraska",
+      "mascot": "NEB",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/ZEU_G462krQ_8MEaZD8pVg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/nebraska.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "",
+    "status": "FINAL",
+    "odds": "UCLA -10.5, U 48.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "SMU",
+      "mascot": "",
+      "rank": "",
+      "record": "7-6",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/wqmpYmc2rLxuLwEieyB6Eg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20230830/500x500/SMU.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "UCLA",
+      "mascot": "",
+      "rank": "15",
+      "record": "11-3",
+      "score": "15",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/2jhGlSecRBIz63RSnP7ewQ--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181206/500x500/ucla.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "",
+    "status": "FINAL",
+    "odds": "MISS -7.5, U 71.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "USC",
+      "mascot": "",
+      "rank": "12",
+      "record": "9-4",
+      "score": "12",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/X9zTDz1fuuxTvp4J0O9qSg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181204/500x500/usc.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Mississippi",
+      "mascot": "MISS",
+      "rank": "21",
+      "record": "9-4",
+      "score": "21",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/x1qfbI1ZruVkkM4bD1rF2w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/20260702/Ole_Miss_Rebels_500.png.cf.webp"
+    }
+  },
+  {
+    "datetime": "",
+    "status": "FINAL",
+    "odds": "BAY +3.5, O 45.5",
+    "tv": "",
+    "awayTeam": {
+      "name": "Baylor",
+      "mascot": "BAY",
+      "rank": "",
+      "record": "6-7",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/HA8r92fhvfa9KY9QzAzq1w--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaab/20211221/500x500/Baylor-Bears.png.cf.webp"
+    },
+    "homeTeam": {
+      "name": "Missouri",
+      "mascot": "MIZZ",
+      "rank": "",
+      "record": "8-5",
+      "score": "",
+      "logo": "https://s.yimg.com/iu/api/res/1.2/36LgNj4qJwBUnb3i.y7aOg--~B/YXBwaWQ9c2hhcmVkO2ZpPWZpbGw7cT03NTtoPTgwO3c9ODA-/https://s.yimg.com/cv/apiv2/default/ncaaf/20181126/500x500/missouri.png.cf.webp"
     }
   }
 ]
